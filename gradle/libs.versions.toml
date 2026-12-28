@@ -1,0 +1,40 @@
+[versions]
+agp = "8.2.0"
+kotlin = "1.9.22"
+composeBom = "2024.01.00"
+composeCompiler = "1.5.11"
+navigation = "2.7.7"
+lifecycle = "2.7.0"
+room = "2.6.1"
+hilt = "2.50"
+okhttp = "4.12.0"
+coil = "2.6.0"
+timestamp = "1.5.0"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version = "1.12.0" }
+androidx-lifecycle-viewmodel-ktx = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-ktx", version = "{lifecycle}" }
+androidx-lifecycle-runtime-compose = { group = "androidx.lifecycle", name = "lifecycle-runtime-compose", version = "{lifecycle}" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version = "1.8.2" }
+androidx-compose-ui = { group = "androidx.compose.ui", name = "ui", version = "{composeBom}" }
+androidx-compose-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics", version = "{composeBom}" }
+androidx-compose-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling", version = "{composeBom}" }
+androidx-compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview", version = "{composeBom}" }
+compose-bom = { group = "androidx.compose", name = "compose-bom", version = "{composeBom}" }
+androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3", version = "{composeBom}" }
+androidx-compose-material-icons-extended = { group = "androidx.compose.material", name = "material-icons-extended", version = "{composeBom}" }
+androidx-navigation-compose = { group = "androidx.navigation", name = "navigation-compose", version = "{navigation}" }
+androidx-room-runtime = { group = "androidx.room", name = "room-runtime", version = "{room}" }
+androidx-room-ktx = { group = "androidx.room", name = "room-ktx", version = "{room}" }
+androidx-room-compiler = { group = "androidx.room", name = "room-compiler", version = "{room}" }
+androidx-hilt-navigation-compose = { group = "androidx.hilt", name = "hilt-navigation-compose", version = "{hilt}" }
+okhttp = { group = "com.squareup.okhttp3", name = "okhttp", version = "{okhttp}" }
+coil-compose = { group = "io.coil-kt.coil", name = "coil-compose", version = "{coil}" }
+kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version = "1.7.3" }
+
+[plugins]
+android-application = { id = "com.android.application", version = "{agp}" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version = "{kotlin}" }
+kotlin-parcelize = { id = "org.jetbrains.kotlin.plugin.parcelize", version = "{kotlin}" }
+navigation-safe-args = { id = "androidx.navigation.safeargs", version = "{navigation}" }
+hilt = { id = "com.google.dagger.hilt.android", version = "{hilt}" }

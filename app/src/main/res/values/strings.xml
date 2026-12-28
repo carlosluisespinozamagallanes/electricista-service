@@ -1,0 +1,85 @@
+<resources>
+    <string name="app_name">Electricista Service</string>
+
+    <!-- Auth -->
+    <string name="login_title">Iniciar sesión</string>
+    <string name="register_title">Registrarse</string>
+    <string name="email">Correo electrónico</string>
+    <string name="email_hint">correo@ejemplo.com</string>
+    <string name="password">Contraseña</string>
+    <string name="password_hint">••••••••</string>
+    <string name="name">Nombre completo</string>
+    <string name="name_hint">Juan Pérez</string>
+    <string name="phone">Teléfono</string>
+    <string name="phone_hint">+593 99 999 9999</string>
+    <string name="role_client">Cliente</string>
+    <string name="role_electrician">Electricista</string>
+    <string name="login_button">Ingresar</string>
+    <string name="register_button">Crear cuenta</string>
+    <string name="no_account">¿No tienes cuenta?</string>
+    <string name="have_account">¿Ya tienes cuenta?</string>
+    <string name="go_register">Regístrate</string>
+    <string name="go_login">Inicia sesión</string>
+    <string name="login_success">Bienvenido</string>
+    <string name="error_required">Campo obligatorio</string>
+    <string name="error_email">Correo inválido</string>
+    <string name="error_password_short">Mínimo 6 caracteres</string>
+
+    <!-- Home -->
+    <string name="home_title">Inicio</string>
+    <string name="welcome">Bienvenido, %1$s</string>
+    <string name="quick_services">Servicios rápidos</string>
+    <string name="service_repair">Reparación eléctrica</string>
+    <string name="service_installation">Instalación domiciliaria</string>
+    <string name="service_maintenance">Mantenimiento preventivo</string>
+    <string name="service_inspection">Inspección de tablero</string>
+    <string name="see_all">Ver todos</string>
+    <string name="my_appointments">Mis citas</string>
+    <string name="new_appointment">Agendar servicio</string>
+    <string name="status_pending">Pendiente</string>
+    <string name="status_in_progress">En curso</string>
+    <string name="status_completed">Completado</string>
+    <string name="status_cancelled">Cancelado</string>
+
+    <!-- Services catalog -->
+    <string name="catalog_title">Servicios disponibles</string>
+    <string name="search_services">Buscar servicios…</string>
+    <string name="price_from">Desde $%1$s</string>
+    <string name="duration">Duración</string>
+    <string name="book_now">Agendar ahora</string>
+
+    <!-- Appointment -->
+    <string name="appointment_title">Agendar cita</string>
+    <string name="select_date">Seleccionar fecha</string>
+    <string name="select_time">Seleccionar hora</string>
+    <string name="address">Dirección del servicio</string>
+    <string name="address_hint">Calle y número</string>
+    <string name="notes">Notas adicionales</string>
+    <string name="notes_hint">Detalles del problema…</string>
+    <string name="confirm_book">Confirmar agendamiento</string>
+    <string name="book_success">Cita agendada correctamente</string>
+    <string name="book_error">No se pudo agendar la cita</string>
+
+    <!-- History -->
+    <string name="history_title">Historial de citas</string>
+    <string name="no_appointments">No tienes citas registradas</string>
+    <string name="appointment_on">Cita el %1$s a las %2$s</string>
+    <string name="service_for">Servicio: %1$s</string>
+    <string name="total">Total: $%1$s</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Perfil</string>
+    <string name="edit_profile">Editar perfil</string>
+    <string name="logout">Cerrar sesión</string>
+    <string name="rating">Calificación</string>
+    <string name="jobs_completed">Trabajos completados</string>
+    <string name="member_since">Miembro desde</string>
+
+    <!-- Generic -->
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="ok">Aceptar</string>
+    <string name="loading">Cargando…</string>
+    <string name="error">Error</string>
+    <string name="try_again">Intentar de nuevo</string>
+</resources>
