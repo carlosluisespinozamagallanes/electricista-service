@@ -1,0 +1,62 @@
+name: Build y release APK
+
+on:
+  push:
+    branches: [ "master" ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-release:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar JDK
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Dar permisos al wrapper de Gradle
+        run: chmod +x ./gradlew
+
+      - name: Compilar APK de debug
+        run: ./gradlew assembleDebug
+
+      - name: Obtener versionCode y versionName
+        id: version
+        run: |
+          VERSION_NAME=$(grep 'versionName' app/build.gradle.kts | head -1 | sed -E 's/.*versionName[[:space:]]*=([^ ]*).*/\1/' | tr -d '"')
+          VERSION_CODE=$(grep 'versionCode' app/build.gradle.kts | head -1 | sed -E 's/.*versionCode[[:space:]]*=([0-9]+).*/\1/')
+          echo "version_name=$VERSION_NAME" >> $GITHUB_OUTPUT
+          echo "version_code=$VERSION_CODE" >> $GITHUB_OUTPUT
+
+      - name: Crear release en GitHub Releases
+        id: create_release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="v${{ steps.version.outputs.version_name }}"
+          gh release create "$TAG" \
+            --repo ${{ github.repository }} \
+            --title "Electricista Service v${{ steps.version.outputs.version_name }}" \
+            --notes "Release automático desde GitHub Actions.
+
+            versionCode: ${{ steps.version.outputs.version_code }}
+            versionName: ${{ steps.version.outputs.version_name }}" \
+            --generate-notes
+
+      - name: Subir APK al release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="v${{ steps.version.outputs.version_name }}"
+          gh release upload "$TAG" \
+            --repo ${{ github.repository }} \
+            --clobber \
+            app/build/outputs/apk/debug/app-debug.apk
